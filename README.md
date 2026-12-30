@@ -1,10 +1,14 @@
+# White Magic Camera
+
+An Android camera app for exploring manual exposure, focus and color grading with CameraX and Camera2.
+
+## Try a controlled shot
+
+Frame a stationary subject on a physical device. Lock focus where supported, change ISO and watch the histogram. Apply a 3D LUT and vary its intensity to compare the color rendering. Available controls depend on the camera hardware.
+
 <p align="center">
   <img src="screenshots/01-main.png" width="280" alt="White Magic Camera interface">
 </p>
-
-# White Magic Camera
-
-A professional-style Android camera interface with manual controls, 3D LUT grading, and telemetry.
 
 ## Highlights
 
